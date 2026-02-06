@@ -1,0 +1,29 @@
+{
+  "scenes": [
+	{
+	  "background": "forest",
+	  "text": "One day, a clever fox was walking through the forest.",
+	  "state": "walk"
+	},
+	{
+	  "background": "forest",
+	  "text": "Suddenly, the fox accidentally fell into a deep well.",
+	  "state": "fall"
+	},
+	{
+	  "background": "forest",
+	  "text": "The fox was trapped inside the well and started thinking calmly.",
+	  "state": "think"
+	},
+	{
+	  "background": "forest",
+	  "text": "After thinking carefully, the fox found a way to jump out of the well.",
+	  "state": "jump"
+	},
+	{
+	  "background": "forest",
+	  "text": "The fox came out wet and tired, but learned to think before acting.",
+	  "state": "drenched"
+	}
+  ]
+}

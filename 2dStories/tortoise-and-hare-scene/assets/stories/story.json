@@ -1,0 +1,35 @@
+{
+  "story_title": "The Tortoise and the Rabbit",
+  "scenes": [
+	{
+	  "background": "racingtrack",
+	  "characters": ["rabbit", "tortise"],
+	  "text": "The rabbit laughed at the slow tortoise."
+	},
+	{
+	  "background": "racingtrack",
+	  "characters": ["rabbit", "tortise"],
+	  "text": "The race began, and both started running."
+	},
+	{
+	  "background": "racingtrack",
+	  "characters": ["rabbit"],
+	  "text": "The rabbit slowed down near a tree."
+	},
+	{
+	  "background": "racingtrack",
+	  "characters": ["rabbit"],
+	  "text": "The rabbit fell asleep under the tree."
+	},
+	{
+	  "background": "racingtrack",
+	  "characters": ["tortise"],
+	  "text": "The tortoise kept moving slowly."
+	},
+	{
+	  "background": "finish",
+	  "characters": ["tortise"],
+	  "text": "Slow and steady, the tortoise won the race."
+	}
+  ]
+}

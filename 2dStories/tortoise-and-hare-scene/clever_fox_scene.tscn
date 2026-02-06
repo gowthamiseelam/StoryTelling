@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://casupigeqcvb"]
+
+[ext_resource type="Script" uid="uid://213jws1gxb2l" path="res://CleverFoxScene.gd" id="1_kkq8g"]
+
+[node name="CleverFoxScene" type="Node2D"]
+script = ExtResource("1_kkq8g")
+
+[node name="Background" type="Sprite2D" parent="."]
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Dialogue" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0

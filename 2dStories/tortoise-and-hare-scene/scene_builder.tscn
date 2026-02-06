@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://bk8vase6jvwpt"]
+
+[ext_resource type="Script" uid="uid://cpr15saxovka3" path="res://SceneBuilder.gd" id="1_lh0vb"]
+
+[node name="SceneBuilder" type="Node2D"]
+script = ExtResource("1_lh0vb")
+
+[node name="Background" type="Sprite2D" parent="."]
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Dialogue" type="Label" parent="."]
+offset_left = 16.0
+offset_top = 9.0
+offset_right = 524.0
+offset_bottom = 493.0
+theme_override_font_sizes/font_size = 30
+text = "Story will apperar here"
+autowrap_mode = 2

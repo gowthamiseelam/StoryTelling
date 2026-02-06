@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://3ryh7w4vmisk"]
+
+[ext_resource type="Script" uid="uid://cxg10jehw0cbc" path="res://StoryMenu.gd" id="1_5uall"]
+
+[node name="StoryMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5uall")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TortoiseButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="FoxButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[connection signal="pressed" from="VBoxContainer/TortoiseButton" to="." method="_on_tortoise_pressed"]
+[connection signal="pressed" from="VBoxContainer/FoxButton" to="." method="_on_fox_button_pressed"]
